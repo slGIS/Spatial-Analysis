@@ -4,4 +4,3 @@ Spatial Analysis of Soil Humus Content and Average Water Capacity across differe
 <img width="1389" height="590" alt="Violin_plot_awc_average" src="https://github.com/user-attachments/assets/170ffe18-b60b-42e3-879f-7f679d9fed94" />
 <img width="766" height="698" alt="Humus_content_distribution_per_soil_profile" src="https://github.com/user-attachments/assets/580ea449-bcf7-4e51-9b94-8e1d29d938ff" />
 <img width="2731" height="2370" alt="static_map" src="https://github.com/user-attachments/assets/255bf14f-3062-4e91-a960-425287ba5b97" />
-
